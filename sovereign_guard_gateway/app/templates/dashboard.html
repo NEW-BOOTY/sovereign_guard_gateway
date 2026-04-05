@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <title>SovereignGuard AI Gateway</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="/static/css/style.css" />
+</head>
+<body>
+  <div class="sg-root">
+    <aside class="sg-sidebar">
+      <div class="sg-logo">SovereignGuard</div>
+      <nav class="sg-nav">
+        <a href="/ui" class="active">Dashboard</a>
+        <a href="/docs" target="_blank">API Docs</a>
+      </nav>
+      <div class="sg-footer">
+        <span>© <span id="year"></span> Devin B. Royal</span>
+      </div>
+    </aside>
+    <main class="sg-main">
+      <header class="sg-header">
+        <div>
+          <h1>SovereignGuard AI Gateway</h1>
+          <p>Policy-enforced AI routing with provable privacy and full auditability.</p>
+        </div>
+        <div class="sg-status-pill">
+          <span class="dot"></span>
+          <span>Online</span>
+        </div>
+      </header>
+
+      <section class="sg-grid">
+        <div class="sg-card">
+          <h2>Privacy Enforcement</h2>
+          <p>Define policies, mask sensitive fields, and generate immutable audit trails.</p>
+          <a href="/docs#/privacy" target="_blank" class="sg-link">View Privacy API →</a>
+        </div>
+        <div class="sg-card">
+          <h2>Multi-AI Routing</h2>
+          <p>Route requests to the right model based on policy, cost, and sensitivity.</p>
+          <a href="/docs#/routing" target="_blank" class="sg-link">View Routing API →</a>
+        </div>
+        <div class="sg-card">
+          <h2>Compliance & Audit</h2>
+          <p>Trace every decision with a unique trace ID and structured audit log.</p>
+          <a href="/docs#/privacy/get_audit_api_v1_privacy_audits__trace_id__get" target="_blank" class="sg-link">Audit Endpoint →</a>
+        </div>
+      </section>
+
+      <section class="sg-welcome">
+        <h2>Welcome to SovereignGuard</h2>
+        <p>
+          This gateway sits between your data and your AI providers, enforcing privacy,
+          routing intelligently, and leaving a verifiable trail for every decision.
+        </p>
+        <p>
+          Start by creating a privacy policy, then test enforcement and routing directly
+          from the API docs.
+        </p>
+      </section>
+    </main>
+  </div>
+  <script src="/static/js/app.js"></script>
+</body>
+</html>
